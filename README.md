@@ -6,11 +6,15 @@ I build web applications with Java, Spring Boot and MySQL. I also use JavaScript
 
 ## Featured project
 
-### Online shopping application
+### [Online Shopping App](https://github.com/Nithish-Chary/online-shopping-app)
 
-I built a storefront with user authentication and order management. I used Spring Boot for the REST APIs, Spring Data JPA and Hibernate to store orders in MySQL, and JSP and Bootstrap for the interface.
+I built a shopping application with three roles. A vendor lists a product, a customer changes the quantity in their cart and places an order, and an administrator reviews the result.
 
-I kept the order logic separate from the page templates so I could change how an order is displayed without changing how it is processed.
+I used **Java 17, Spring Boot, Spring MVC, JSP and Bootstrap** for the web application and **Spring Data JPA, Hibernate and MySQL** for persistence.
+
+The walkthrough follows a ₹500 USB mouse from the vendor's form to a ₹1,000 order for two. You can trace the calculation in [OrderController.java](https://github.com/Nithish-Chary/online-shopping-app/blob/main/src/main/java/com/genpact/online_shopping_app/controller/OrderController.java) and check the saved result with a [MySQL query](https://github.com/Nithish-Chary/online-shopping-app/blob/main/docs/DATABASE.md).
+
+[Run the project](https://github.com/Nithish-Chary/online-shopping-app/blob/main/docs/SETUP.md) · [See the screenshots](https://github.com/Nithish-Chary/online-shopping-app/blob/main/docs/WALKTHROUGH.md) · [Follow the Java code](https://github.com/Nithish-Chary/online-shopping-app/blob/main/docs/REVISION.md)
 
 ## Professional experience
 
